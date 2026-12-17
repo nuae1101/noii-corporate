@@ -1,4 +1,4 @@
-# 株式会社noii コーポレートサイトの運用
+# 株式会社NOII コーポレートサイトの運用
 
 - 正本は GitHub の `nuae1101/noii-corporate` の `main`。公開先は GitHub Pages の [noii-official.com](https://noii-official.com/)。
 - 更新は Codex から GitHub リポジトリに直接反映する。サイト一式の ZIP を受け渡す運用は行わない。
