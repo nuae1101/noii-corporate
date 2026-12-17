@@ -6,3 +6,36 @@
   body.editorial .ed-intro { padding-bottom: 55px; }
   body.editorial .ed-grow { margin-top: -105px; }
 }
+
+body.editorial .ed-grow-frame {
+  --grow-start-width: 48vw;
+  --grow-start-height: 57vh;
+  width: calc(var(--grow-start-width) + (100vw - var(--grow-start-width)) * var(--grow-progress, 0));
+  height: calc(var(--grow-start-height) + (100vh - var(--grow-start-height)) * var(--grow-progress, 0));
+}
+
+@media (max-width: 700px) {
+  body.editorial .ed-grow-frame {
+    --grow-start-width: min(88vw, 68vh);
+    --grow-start-height: min(66vw, 51vh);
+  }
+}
+
+.ed-hero .ed-hero-location {
+  margin: 0.9rem 0 0;
+  font-size: clamp(12px, 1.15vw, 16px);
+  line-height: 1.65;
+  letter-spacing: 0.06em;
+  text-shadow: 0 1px 6px #000;
+}
+
+.salon-story .story-salon-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55em;
+  margin-top: 1rem;
+  padding-bottom: 0.25em;
+  border-bottom: 1px solid currentColor;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+}
